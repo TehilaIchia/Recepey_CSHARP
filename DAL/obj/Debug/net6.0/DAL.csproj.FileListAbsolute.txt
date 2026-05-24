@@ -1,0 +1,70 @@
+Z:\WepApi\פרויקט\Recepey\DAL\obj\Debug\net6.0\DAL.csproj.AssemblyReference.cache
+Z:\WepApi\פרויקט\Recepey\DAL\obj\Debug\net6.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+Z:\WepApi\פרויקט\Recepey\DAL\obj\Debug\net6.0\DAL.AssemblyInfoInputs.cache
+Z:\WepApi\פרויקט\Recepey\DAL\obj\Debug\net6.0\DAL.AssemblyInfo.cs
+Z:\WepApi\פרויקט\Recepey\DAL\obj\Debug\net6.0\DAL.csproj.CoreCompileInputs.cache
+Z:\WepApi\פרויקט\Recepey\DAL\bin\Debug\net6.0\DAL.deps.json
+Z:\WepApi\פרויקט\Recepey\DAL\bin\Debug\net6.0\DAL.runtimeconfig.json
+Z:\WepApi\פרויקט\Recepey\DAL\bin\Debug\net6.0\DAL.dll
+Z:\WepApi\פרויקט\Recepey\DAL\bin\Debug\net6.0\DAL.pdb
+Z:\WepApi\פרויקט\Recepey\DAL\obj\Debug\net6.0\DAL.dll
+Z:\WepApi\פרויקט\Recepey\DAL\obj\Debug\net6.0\refint\DAL.dll
+Z:\WepApi\פרויקט\Recepey\DAL\obj\Debug\net6.0\DAL.pdb
+Z:\WepApi\פרויקט\Recepey\DAL\obj\Debug\net6.0\DAL.genruntimeconfig.cache
+Z:\WepApi\פרויקט\Recepey\DAL\obj\Debug\net6.0\ref\DAL.dll
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\DAL\bin\Debug\net6.0\DAL.deps.json
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\DAL\bin\Debug\net6.0\DAL.runtimeconfig.json
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\DAL\bin\Debug\net6.0\DAL.dll
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\DAL\bin\Debug\net6.0\DAL.pdb
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\DAL\obj\Debug\net6.0\DAL.csproj.AssemblyReference.cache
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\DAL\obj\Debug\net6.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\DAL\obj\Debug\net6.0\DAL.AssemblyInfoInputs.cache
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\DAL\obj\Debug\net6.0\DAL.AssemblyInfo.cs
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\DAL\obj\Debug\net6.0\DAL.csproj.CoreCompileInputs.cache
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\DAL\obj\Debug\net6.0\DAL.dll
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\DAL\obj\Debug\net6.0\refint\DAL.dll
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\DAL\obj\Debug\net6.0\DAL.pdb
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\DAL\obj\Debug\net6.0\DAL.genruntimeconfig.cache
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\DAL\obj\Debug\net6.0\ref\DAL.dll
+Z:\פרויקט -מתכונים\WEB\Recepey\DAL\bin\Debug\net6.0\DAL.deps.json
+Z:\פרויקט -מתכונים\WEB\Recepey\DAL\bin\Debug\net6.0\DAL.runtimeconfig.json
+Z:\פרויקט -מתכונים\WEB\Recepey\DAL\bin\Debug\net6.0\DAL.dll
+Z:\פרויקט -מתכונים\WEB\Recepey\DAL\bin\Debug\net6.0\DAL.pdb
+Z:\פרויקט -מתכונים\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.csproj.AssemblyReference.cache
+Z:\פרויקט -מתכונים\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+Z:\פרויקט -מתכונים\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.AssemblyInfoInputs.cache
+Z:\פרויקט -מתכונים\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.AssemblyInfo.cs
+Z:\פרויקט -מתכונים\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.csproj.CoreCompileInputs.cache
+Z:\פרויקט -מתכונים\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.dll
+Z:\פרויקט -מתכונים\WEB\Recepey\DAL\obj\Debug\net6.0\refint\DAL.dll
+Z:\פרויקט -מתכונים\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.pdb
+Z:\פרויקט -מתכונים\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.genruntimeconfig.cache
+Z:\פרויקט -מתכונים\WEB\Recepey\DAL\obj\Debug\net6.0\ref\DAL.dll
+E:\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.dll
+E:\WEB\Recepey\DAL\obj\Debug\net6.0\refint\DAL.dll
+E:\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.pdb
+E:\WEB\Recepey\DAL\bin\Debug\net6.0\DAL.deps.json
+E:\WEB\Recepey\DAL\bin\Debug\net6.0\DAL.runtimeconfig.json
+E:\WEB\Recepey\DAL\bin\Debug\net6.0\DAL.dll
+E:\WEB\Recepey\DAL\bin\Debug\net6.0\DAL.pdb
+E:\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.csproj.AssemblyReference.cache
+E:\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+E:\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.AssemblyInfoInputs.cache
+E:\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.AssemblyInfo.cs
+E:\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.csproj.CoreCompileInputs.cache
+E:\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.genruntimeconfig.cache
+E:\WEB\Recepey\DAL\obj\Debug\net6.0\ref\DAL.dll
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\DAL\bin\Debug\net6.0\DAL.deps.json
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\DAL\bin\Debug\net6.0\DAL.runtimeconfig.json
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\DAL\bin\Debug\net6.0\DAL.dll
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\DAL\bin\Debug\net6.0\DAL.pdb
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.csproj.AssemblyReference.cache
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.AssemblyInfoInputs.cache
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.AssemblyInfo.cs
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.csproj.CoreCompileInputs.cache
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.dll
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\DAL\obj\Debug\net6.0\refint\DAL.dll
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.pdb
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\DAL\obj\Debug\net6.0\DAL.genruntimeconfig.cache
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\DAL\obj\Debug\net6.0\ref\DAL.dll

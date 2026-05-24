@@ -1,0 +1,85 @@
+Z:\WepApi\פרויקט\Recepey\BLL\bin\Debug\net6.0\BLL.deps.json
+Z:\WepApi\פרויקט\Recepey\BLL\bin\Debug\net6.0\BLL.dll
+Z:\WepApi\פרויקט\Recepey\BLL\bin\Debug\net6.0\BLL.pdb
+Z:\WepApi\פרויקט\Recepey\BLL\bin\Debug\net6.0\DAL.dll
+Z:\WepApi\פרויקט\Recepey\BLL\bin\Debug\net6.0\DAL.pdb
+Z:\WepApi\פרויקט\Recepey\BLL\obj\Debug\net6.0\BLL.csproj.AssemblyReference.cache
+Z:\WepApi\פרויקט\Recepey\BLL\obj\Debug\net6.0\BLL.GeneratedMSBuildEditorConfig.editorconfig
+Z:\WepApi\פרויקט\Recepey\BLL\obj\Debug\net6.0\BLL.AssemblyInfoInputs.cache
+Z:\WepApi\פרויקט\Recepey\BLL\obj\Debug\net6.0\BLL.AssemblyInfo.cs
+Z:\WepApi\פרויקט\Recepey\BLL\obj\Debug\net6.0\BLL.csproj.CoreCompileInputs.cache
+Z:\WepApi\פרויקט\Recepey\BLL\obj\Debug\net6.0\BLL.csproj.CopyComplete
+Z:\WepApi\פרויקט\Recepey\BLL\obj\Debug\net6.0\BLL.dll
+Z:\WepApi\פרויקט\Recepey\BLL\obj\Debug\net6.0\refint\BLL.dll
+Z:\WepApi\פרויקט\Recepey\BLL\obj\Debug\net6.0\BLL.pdb
+Z:\WepApi\פרויקט\Recepey\BLL\obj\Debug\net6.0\ref\BLL.dll
+Z:\WepApi\פרויקט\Recepey\BLL\bin\Debug\net6.0\DTO.dll
+Z:\WepApi\פרויקט\Recepey\BLL\bin\Debug\net6.0\DTO.pdb
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\BLL\bin\Debug\net6.0\BLL.deps.json
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\BLL\bin\Debug\net6.0\BLL.dll
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\BLL\bin\Debug\net6.0\BLL.pdb
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\BLL\bin\Debug\net6.0\DAL.dll
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\BLL\bin\Debug\net6.0\DTO.dll
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\BLL\bin\Debug\net6.0\DAL.pdb
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\BLL\bin\Debug\net6.0\DTO.pdb
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\BLL\obj\Debug\net6.0\BLL.csproj.AssemblyReference.cache
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\BLL\obj\Debug\net6.0\BLL.GeneratedMSBuildEditorConfig.editorconfig
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\BLL\obj\Debug\net6.0\BLL.AssemblyInfoInputs.cache
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\BLL\obj\Debug\net6.0\BLL.AssemblyInfo.cs
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\BLL\obj\Debug\net6.0\BLL.csproj.CoreCompileInputs.cache
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\BLL\obj\Debug\net6.0\BLL.csproj.CopyComplete
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\BLL\obj\Debug\net6.0\BLL.dll
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\BLL\obj\Debug\net6.0\refint\BLL.dll
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\BLL\obj\Debug\net6.0\BLL.pdb
+Y:\מחזור5\תיכנות\תהילה עזאני\WepApi\פרויקט\Recepey\BLL\obj\Debug\net6.0\ref\BLL.dll
+Z:\פרויקט -מתכונים\WEB\Recepey\BLL\bin\Debug\net6.0\BLL.deps.json
+Z:\פרויקט -מתכונים\WEB\Recepey\BLL\bin\Debug\net6.0\BLL.dll
+Z:\פרויקט -מתכונים\WEB\Recepey\BLL\bin\Debug\net6.0\BLL.pdb
+Z:\פרויקט -מתכונים\WEB\Recepey\BLL\bin\Debug\net6.0\DAL.dll
+Z:\פרויקט -מתכונים\WEB\Recepey\BLL\bin\Debug\net6.0\DTO.dll
+Z:\פרויקט -מתכונים\WEB\Recepey\BLL\bin\Debug\net6.0\DAL.pdb
+Z:\פרויקט -מתכונים\WEB\Recepey\BLL\bin\Debug\net6.0\DTO.pdb
+Z:\פרויקט -מתכונים\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.csproj.AssemblyReference.cache
+Z:\פרויקט -מתכונים\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.GeneratedMSBuildEditorConfig.editorconfig
+Z:\פרויקט -מתכונים\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.AssemblyInfoInputs.cache
+Z:\פרויקט -מתכונים\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.AssemblyInfo.cs
+Z:\פרויקט -מתכונים\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.csproj.CoreCompileInputs.cache
+Z:\פרויקט -מתכונים\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.csproj.CopyComplete
+Z:\פרויקט -מתכונים\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.dll
+Z:\פרויקט -מתכונים\WEB\Recepey\BLL\obj\Debug\net6.0\refint\BLL.dll
+Z:\פרויקט -מתכונים\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.pdb
+Z:\פרויקט -מתכונים\WEB\Recepey\BLL\obj\Debug\net6.0\ref\BLL.dll
+E:\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.dll
+E:\WEB\Recepey\BLL\obj\Debug\net6.0\refint\BLL.dll
+E:\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.pdb
+E:\WEB\Recepey\BLL\bin\Debug\net6.0\BLL.deps.json
+E:\WEB\Recepey\BLL\bin\Debug\net6.0\BLL.dll
+E:\WEB\Recepey\BLL\bin\Debug\net6.0\BLL.pdb
+E:\WEB\Recepey\BLL\bin\Debug\net6.0\DAL.dll
+E:\WEB\Recepey\BLL\bin\Debug\net6.0\DTO.dll
+E:\WEB\Recepey\BLL\bin\Debug\net6.0\DAL.pdb
+E:\WEB\Recepey\BLL\bin\Debug\net6.0\DTO.pdb
+E:\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.csproj.AssemblyReference.cache
+E:\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.GeneratedMSBuildEditorConfig.editorconfig
+E:\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.AssemblyInfoInputs.cache
+E:\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.AssemblyInfo.cs
+E:\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.csproj.CoreCompileInputs.cache
+E:\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.csproj.Up2Date
+E:\WEB\Recepey\BLL\obj\Debug\net6.0\ref\BLL.dll
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\BLL\bin\Debug\net6.0\BLL.deps.json
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\BLL\bin\Debug\net6.0\BLL.dll
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\BLL\bin\Debug\net6.0\BLL.pdb
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\BLL\bin\Debug\net6.0\DAL.dll
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\BLL\bin\Debug\net6.0\DTO.dll
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\BLL\bin\Debug\net6.0\DAL.pdb
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\BLL\bin\Debug\net6.0\DTO.pdb
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.csproj.AssemblyReference.cache
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.AssemblyInfoInputs.cache
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.AssemblyInfo.cs
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.csproj.CoreCompileInputs.cache
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.csproj.Up2Date
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.dll
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\BLL\obj\Debug\net6.0\refint\BLL.dll
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\BLL\obj\Debug\net6.0\BLL.pdb
+C:\Users\משתמש\Documents\תהילה תיכנות שנה ב\WebApi\פרויקט חנוכה\WEB\Recepey\BLL\obj\Debug\net6.0\ref\BLL.dll
